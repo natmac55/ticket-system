@@ -1,0 +1,28 @@
+ticket_id,subject,description,expected_category,predicted_category,result
+60,Old account still active,A former member of staff still appears to have an active account.,Account Support,Account Support,Correct
+7,Monitor has no signal,The monitor says no signal even though the computer is switched on.,Technical Issue,Technical Issue,Correct
+67,Shared folder access request,Please add my account to the shared folder for the science department.,Account Support,Account Support,Correct
+17,Unable to access email,I can log in to the computer but cannot access my email account.,Account Support,Account Support,Correct
+34,Printer paper jam,The office printer is showing a paper jam error and will not continue printing.,Technical Issue,Technical Issue,Correct
+79,Request training material,Can you send training material for using Microsoft Teams with students.,General Enquiry,General Enquiry,Correct
+59,Access to finance system,I need access to the finance system for my new job role.,Account Support,Account Support,Correct
+75,Guidance for guest access,Can you provide guidance on how visitors can access the guest Wi-Fi.,General Enquiry,General Enquiry,Correct
+51,Password expired,My password has expired and I need help setting a new one.,Account Support,Account Support,Correct
+70,Temporary account access,I need temporary access to another system while covering a colleague.,Account Support,Account Support,Correct
+89,Question about file sharing,What is the recommended way to share large files with students.,General Enquiry,General Enquiry,Correct
+8,Audio not working,There is no sound from the speakers during a presentation.,Technical Issue,Technical Issue,Correct
+3,Software will not open,Microsoft Teams will not open on my desktop and shows an error message.,Technical Issue,Technical Issue,Correct
+37,Headset microphone problem,My headset microphone is not picking up sound during online meetings.,Technical Issue,Technical Issue,Correct
+30,Information about updates,When will the computers in the library next be updated.,General Enquiry,General Enquiry,Correct
+72,Request laptop information,Can you tell me what laptops are available for staff borrowing.,General Enquiry,General Enquiry,Correct
+76,Software licence question,Can you confirm whether the college has a licence for Adobe software.,General Enquiry,General Enquiry,Correct
+32,Screen flickering,The display on my monitor keeps flickering while I am working.,Technical Issue,Technical Issue,Correct
+35,Scanner not detected,The scanning software cannot find the connected scanner on this computer.,Technical Issue,Technical Issue,Correct
+18,Permission denied,I receive a permission denied message when opening a shared folder.,Account Support,Account Support,Correct
+61,Student cannot log in,A student is unable to log in to their college account.,Account Support,Account Support,Correct
+4,Computer running slowly,The classroom computer takes a long time to start and freezes during use.,Technical Issue,Technical Issue,Correct
+88,Information about updates,Can you provide information about planned computer updates this term.,General Enquiry,General Enquiry,Correct
+55,Change account name,My name has changed and I need my account details updated.,Account Support,Account Support,Correct
+38,File will not open,A document saved on the desktop will not open and shows an error message.,Technical Issue,Technical Issue,Correct
+86,Question about loan equipment,How long can staff keep borrowed IT equipment before returning it.,General Enquiry,General Enquiry,Correct
+80,Equipment booking question,What is the process for booking a laptop trolley for a classroom.,General Enquiry,General Enquiry,Correct
