@@ -1,25 +1,21 @@
-# IntelliJ IDEA
+
 .idea/
 *.iml
 out/
 
-# Maven build output
 target/
 
-# Python generated files
 __pycache__/
 *.pyc
 
-# Temporary test database
 database_rebuild_test.db
 
-# VS Code
 .vscode/
 
-# macOS
 .DS_Store
 
-# SQLite temporary files
 *.db-journal
 *.db-wal
 *.db-shm
+
+Add-Content .gitignore "aa_dataset-tickets-multi-lang-5-2-50-version.csv"

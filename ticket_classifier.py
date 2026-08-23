@@ -8,10 +8,10 @@ from sklearn.naive_bayes import MultinomialNB
 from sklearn.pipeline import Pipeline
 
 
-DATASET_FILE = "dummy_ticket_dataset.csv"
-RESULTS_FILE = "classification_results.csv"
-ACCURACY_GRAPH_FILE = "accuracy_graph.png"
-LOSS_GRAPH_FILE = "loss_graph.png"
+DATASET_FILE = "external_ticket_dataset_1800.csv"
+RESULTS_FILE = "external_classification_results_1800.csv"
+ACCURACY_GRAPH_FILE = "external_accuracy_graph_1800.png"
+LOSS_GRAPH_FILE = "external_loss_graph_1800.png"
 
 
 def main():
